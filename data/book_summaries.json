@@ -1,0 +1,119 @@
+[
+  {
+    "title": "1984",
+    "themes": [
+      "distopie",
+      "control social",
+      "libertate",
+      "manipulare"
+    ],
+    "short_summary": "O societate totalitară dominată de Big Brother, în care Winston luptă pentru adevăr și libertate.",
+    "full_summary": "Romanul lui George Orwell descrie o societate distopică aflată sub controlul total al statului. Oamenii sunt supravegheați constant de „Big Brother”, iar gândirea liberă este considerată crimă. Winston Smith încearcă să reziste acestui regim opresiv. Este o poveste despre libertate, adevăr și manipulare ideologică."
+  },
+  {
+    "title": "The Hobbit",
+    "themes": [
+      "aventură",
+      "prietenie",
+      "curaj",
+      "fantezie"
+    ],
+    "short_summary": "Bilbo pornește într-o misiune riscantă și descoperă curajul și resursele sale interioare.",
+    "full_summary": "Bilbo Baggins, un hobbit confortabil și fără aventuri, este invitat într-o misiune de a recupera comoara piticilor păzită de dragonul Smaug. Pe parcursul călătoriei, el descoperă curajul și resursele interioare. Povestea este plină de creaturi fantastice, prietenii neașteptate și momente tensionate."
+  },
+  {
+    "title": "Brave New World",
+    "themes": [
+      "distopie",
+      "control social",
+      "tehnologie",
+      "condiționare"
+    ],
+    "short_summary": "O lume stabilă, dar dezumanizată, bazată pe inginerie socială și plăcere programată.",
+    "full_summary": "Huxley imaginează o societate în care stabilitatea este obținută prin control genetic, condiționare socială și un hedonism fără griji. Individul este subordonat colectivității, iar libertatea este înlocuită de conformism."
+  },
+  {
+    "title": "To Kill a Mockingbird",
+    "themes": [
+      "justiție",
+      "rasism",
+      "maturizare",
+      "empatie"
+    ],
+    "short_summary": "Un avocat apără un bărbat nevinovat într-un Sud profund segregat, văzut prin ochii unei fetițe.",
+    "full_summary": "Povestea urmărește familia Finch în anii 1930. Atticus Finch apără un bărbat de culoare acuzat pe nedrept, iar naratoarea, Scout, învață lecții despre empatie și moralitate."
+  },
+  {
+    "title": "The Catcher in the Rye",
+    "themes": [
+      "maturizare",
+      "alienare",
+      "identitate"
+    ],
+    "short_summary": "Holden Caulfield rătăcește prin New York încercând să găsească sens într-o lume „falsă”.",
+    "full_summary": "Un roman despre adolescență și criza identității. Holden critică ipocrizia din jur și caută autenticitatea, deși o respinge când o găsește."
+  },
+  {
+    "title": "The Lord of the Rings",
+    "themes": [
+      "prietenie",
+      "sacrificiu",
+      "bine vs rău",
+      "fantezie"
+    ],
+    "short_summary": "O misiune epică de a distruge Inelul care corupe totul.",
+    "full_summary": "Frodo și prietenii săi pornesc într-o aventură pentru a distruge Inelul Puterii. Prietenia și curajul sunt puse la încercare în fața unui rău copleșitor."
+  },
+  {
+    "title": "Fahrenheit 451",
+    "themes": [
+      "cenzură",
+      "control informațional",
+      "libertate"
+    ],
+    "short_summary": "Într-o societate în care cărțile sunt arse, un pompier începe să pună întrebări.",
+    "full_summary": "Guy Montag arde cărți pentru a menține ordinea socială, dar întâlnirea cu o tânără nonconformistă îi zdruncină convingerile. O meditație asupra rolului culturii și gândirii critice."
+  },
+  {
+    "title": "The Alchemist",
+    "themes": [
+      "descoperire de sine",
+      "destin",
+      "spiritualitate"
+    ],
+    "short_summary": "Un păstor pornește într-o călătorie pentru a-și urma Legenda Personală.",
+    "full_summary": "Santiago trece prin încercări care îi testează credința și perseverența. Învăță că comoara se află adesea în transformarea interioară."
+  },
+  {
+    "title": "The Chronicles of Narnia: The Lion, the Witch and the Wardrobe",
+    "themes": [
+      "magie",
+      "prietenie",
+      "sacrificiu"
+    ],
+    "short_summary": "Patru copii descoperă Narnia și luptă alături de leul Aslan.",
+    "full_summary": "O poveste alegorică despre bine și rău, iertare și sacrificiu, într-o lume plină de creaturi magice și aventuri."
+  },
+  {
+    "title": "All Quiet on the Western Front",
+    "themes": [
+      "război",
+      "traumă",
+      "pierdere",
+      "prietenie"
+    ],
+    "short_summary": "Un tânăr soldat german relatează ororile frontului în Primul Război Mondial.",
+    "full_summary": "Romanul surprinde deziluzia unei generații aruncate în măcelul războiului, departe de patriotismul romantic."
+  },
+  {
+    "title": "The Name of the Wind",
+    "themes": [
+      "fantezie",
+      "muzică",
+      "magie",
+      "autobiografie fictivă"
+    ],
+    "short_summary": "Kvothe își spune povestea: copil minune, student, arcanist.",
+    "full_summary": "Primul volum din cronicile lui Kvothe explorează drumul unui tânăr talentat prin pierdere, educație și magie, într-o lume bogată în folclor."
+  }
+]
